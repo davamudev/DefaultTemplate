@@ -1,0 +1,18 @@
+name: '${name}'
+main: '${group}.DefaultTemplate'
+description: '${description}'
+version: '${version}'
+author: '${author}'
+api-version: '${minecraftVersion}'
+
+softdepend: []
+
+permissions:
+  defaulttemplate.admin:
+    description: Allows all permissions
+    default: op
+    children:
+      - defaulttemplate.use
+  defaulttemplate.use:
+    default: false
+    description: Allows you to use the command
